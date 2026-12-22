@@ -1,6 +1,6 @@
 {
   "name": "wrdo",
-  "version": "1.0.1",
+  "version": "1.1.1",
   "description": "Find local businesses, menus and price lists in Cape Town and the Western Cape, South Africa, and start a request in WRDO. Read-only, no sign-in.",
   "mcpServers": {
     "wrdo": {
